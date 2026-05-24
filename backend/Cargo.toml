@@ -1,0 +1,20 @@
+[package]
+name = "backend"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix-web = "4.11.0"
+tokio = "1.47.1"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+store = { path = "../store" }
+dotenvy = "0.15.7"
+sqlx = { version = "0.8.6", features = ["postgres", "runtime-tokio-native-tls", "macros"] }
+reqwest = {version = "0.13.3", features=["json"]}
+anyhow = "1.0.102"
+jsonwebtoken = {version = "10.4.0",features = ["rust_crypto"]}
+bcrypt = "0.19.1"
+solana-client = "2.2"
+solana-sdk = "2.2"
+actix-cors = "0.7.1"
